@@ -1,0 +1,10 @@
+{
+  "companies": ["https://www.linkedin.com/company/google/"],
+  "mode": "oneByOne",
+  "depth": "short",
+  "currentJobTitles": ["Software Engineer"],
+  "locations": ["United Kingdom"],
+  "maxItems": 50,
+  "startPage": 1,
+  "delayMs": 2800
+}
